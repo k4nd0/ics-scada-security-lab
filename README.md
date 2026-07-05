@@ -1,3 +1,4 @@
+<img width="1310" height="1062" alt="Screenshot 2026-07-05 at 13 03 55" src="https://github.com/user-attachments/assets/da64a15a-cbe6-44f0-8e8f-52a8c9ef99da" />
 # ICS/SCADA Security Lab — Cyber-Attack Simulation & Defense Plan
 
 > Master's thesis · Rakovski National Defence College · Cybersecurity · 2026
